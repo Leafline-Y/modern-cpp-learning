@@ -35,3 +35,17 @@ cmake-build-*/
 Thumbs.db
 .env
 .env.*
+
+# Lesson 33 generated demo files (when running from the repository root or lesson directories)
+/data/
+/request.bin
+/sequential.bin
+/bulk.bin
+/lesson33_trace.bin
+/test.txt
+lessons/Lesson33_1/data/
+lessons/Lesson33_2/request.bin
+lessons/Lesson33_4/test.txt
+lessons/Lesson33_Benchmark/sequential.bin
+lessons/Lesson33_Benchmark/bulk.bin
+projects/Lesson33_AIInferenceTraceReader&Writer/lesson33_trace.bin
